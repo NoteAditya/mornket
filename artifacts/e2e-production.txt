@@ -1,0 +1,65 @@
+PASS  archive refreshed recently (collector/cron/ingest)  — archive updated 19/10/2026, 3:07:15 am IST
+PASS  api/signals returns items  — 200 items
+PASS  channel publisher: live with fresh items  — 233 in 21-day window · newest 3.2h old
+PASS  channel company: live with fresh items  — 45 in 21-day window · newest 52.7h old
+PASS  channel substack: live with fresh items  — 24 in 21-day window · newest 17.9h old
+PASS  channel vc: live with fresh items  — 12 in 21-day window · newest 80.7h old
+PASS  channel arxiv: live with fresh items  — 70 in 21-day window · newest 75.7h old
+PASS  channel github: live with fresh items  — 5 in 21-day window · newest 76.8h old
+PASS  channel hn: live with fresh items  — 25 in 21-day window · newest 5.4h old
+PASS  channel reddit: live with fresh items  — 110 in 21-day window · newest 0.3h old
+PASS  channel x: shown as not connected (needs-access)  — Awaiting account cookies
+PASS  box-collector items visible on site  — 138 items from collector-fed sources
+PASS  desktop /  — 200
+PASS  desktop /signals  — 200
+PASS  desktop /entities  — 200
+PASS  desktop /deals  — 200
+PASS  desktop /market  — 200
+PASS  desktop /sources  — 200
+PASS  desktop /e/figure  — 200
+PASS  desktop /e/nvidia  — 200
+PASS  desktop /e/a16z  — 200
+PASS  desktop /e/jensen-huang  — 200
+PASS  desktop /s/1gafk623avmr  — 200
+PASS  desktop 404 page
+PASS  mobile /  — 200
+PASS  mobile /signals  — 200
+PASS  mobile /entities  — 200
+PASS  mobile /deals  — 200
+PASS  mobile /market  — 200
+PASS  mobile /sources  — 200
+PASS  mobile /e/figure  — 200
+PASS  mobile /e/nvidia  — 200
+PASS  mobile /e/a16z  — 200
+PASS  mobile /e/jensen-huang  — 200
+PASS  mobile /s/1gafk623avmr  — 200
+PASS  mobile 404 page
+PASS  feed filter: vertical  — 305 → 155
+PASS  feed filter: keyword  — nvidia → 37
+PASS  feed filter: channel chip  — publisher → 155
+PASS  feed filter: category chip  — funding → 5
+PASS  feed filter: range 24h  — 24h → 19
+PASS  feed: show more  — 50 → 110
+PASS  Cmd-K search navigates  — ENTITY → /e/figure
+PASS  header search button opens Cmd-K
+PASS  watchlist: star saves locally  — ["figure"]
+PASS  watchlist: feed filter  — 0 signals for watchlist
+PASS  watchlist: entity directory filter
+PASS  share link copies /s/ URL  — https://mornket.vercel.app/s/1gafk623avmr
+PASS  shared link resolves
+PASS  deals: charts render  — 68 bars
+PASS  deals: deal log  — 50 rows
+PASS  market: TAM→SAM→SOM flow renders  — 4 flows
+PASS  market: flow shows its source
+PASS  market: slider recomputes SOM
+PASS  market: TAM selector switches source
+PASS  market: estimate spectrum  — 16 estimates
+PASS  interactions: no console errors
+PASS  ingest rejects missing token
+PASS  ingest rejects wrong token
+PASS  ingest accepts collector token (sweep + merge + store)  — archive 525 items
+PASS  cron route rejects unauthenticated calls
+PASS  internal link crawl: all 200  — 94 pages crawled
+PASS  outbound citation links: none 404  — 320 links · 283 OK · 37 bot-blocked/paywalled (401/403/timeout) · 0 missing 
+
+63/63 checks passed against https://mornket.vercel.app at 19/10/2026, 3:20:33 am IST
