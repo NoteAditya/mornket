@@ -1,5 +1,19 @@
 [
  {
+  "id": "semianalysis",
+  "name": "SemiAnalysis",
+  "url": "https://newsletter.semianalysis.com/feed",
+  "channel": "substack",
+  "scope": "domain"
+ },
+ {
+  "id": "chipsandcheese",
+  "name": "Chips and Cheese",
+  "url": "https://chipsandcheese.com/feed/",
+  "channel": "substack",
+  "scope": "domain"
+ },
+ {
   "id": "c-greylock",
   "name": "Greylock",
   "url": "https://greylock.com/feed/",

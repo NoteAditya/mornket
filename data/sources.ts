@@ -52,12 +52,10 @@ export const SOURCES: Source[] = [
   { id: "aws-robotics", name: "AWS Robotics Blog", url: "https://aws.amazon.com/blogs/robotics/feed/", channel: "company", weight: 0.8, scope: "domain", home: "https://aws.amazon.com/blogs/robotics/" },
   { id: "waymo", name: "Waymo Blog", url: "https://waymo.com/blog/rss.xml", channel: "company", weight: 1.1, scope: "domain", home: "https://waymo.com/blog/" },
   // Substack & newsletters
-  { id: "semianalysis", name: "SemiAnalysis", url: "https://newsletter.semianalysis.com/feed", channel: "substack", weight: 1.4, scope: "domain", home: "https://newsletter.semianalysis.com" },
   { id: "chipletter", name: "The Chip Letter", url: "https://thechipletter.substack.com/feed", channel: "substack", weight: 1.1, scope: "domain", home: "https://thechipletter.substack.com" },
   { id: "fabricated", name: "Fabricated Knowledge", url: "https://www.fabricatedknowledge.com/feed", channel: "substack", weight: 1.1, scope: "domain", home: "https://www.fabricatedknowledge.com" },
   { id: "asianometry", name: "Asianometry", url: "https://www.asianometry.com/feed", channel: "substack", weight: 1.0, scope: "domain", home: "https://www.asianometry.com" },
   { id: "morethanmoore", name: "More Than Moore", url: "https://morethanmoore.substack.com/feed", channel: "substack", weight: 1.0, scope: "domain", home: "https://morethanmoore.substack.com" },
-  { id: "chipsandcheese", name: "Chips and Cheese", url: "https://chipsandcheese.com/feed/", channel: "substack", weight: 1.0, scope: "domain", home: "https://chipsandcheese.com" },
   { id: "importai", name: "Import AI", url: "https://importai.substack.com/feed", channel: "substack", weight: 1.1, scope: "broad", home: "https://importai.substack.com" },
   { id: "interconnects", name: "Interconnects", url: "https://www.interconnects.ai/feed", channel: "substack", weight: 1.0, scope: "broad", home: "https://www.interconnects.ai" },
   { id: "notboring", name: "Not Boring", url: "https://www.notboring.co/feed", channel: "substack", weight: 1.0, scope: "broad", home: "https://www.notboring.co" },
@@ -95,6 +93,8 @@ export const SOURCES: Source[] = [
 
 /** Fetched by the box collector (Agent Reach toolchain) and pushed to the archive. Every URL verified 19 Oct 2026. */
 export const BOX_SOURCES: Source[] = [
+  { id: "semianalysis", name: "SemiAnalysis", url: "https://newsletter.semianalysis.com/feed", channel: "substack", weight: 1.4, scope: "domain", home: "https://newsletter.semianalysis.com", box: true },
+  { id: "chipsandcheese", name: "Chips and Cheese", url: "https://chipsandcheese.com/feed/", channel: "substack", weight: 1.0, scope: "domain", home: "https://chipsandcheese.com", box: true },
   { id: "c-greylock", name: "Greylock", url: "https://greylock.com/feed/", channel: "vc", weight: 1.0, scope: "broad", home: "https://greylock.com", box: true },
   { id: "c-kleiner", name: "Kleiner Perkins", url: "https://www.kleinerperkins.com/feed/", channel: "vc", weight: 1.0, scope: "broad", home: "https://www.kleinerperkins.com", box: true },
   { id: "c-yc", name: "Y Combinator", url: "https://www.ycombinator.com/blog/rss/", channel: "vc", weight: 0.9, scope: "broad", home: "https://www.ycombinator.com/blog", box: true },

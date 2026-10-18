@@ -29,6 +29,7 @@ async function newPage(mobile) {
 
 // ---------- API: feed + channels ----------
 const api = await (await fetch(`${BASE}/api/signals?limit=200`)).json();
+ok("archive refreshed recently (collector/cron/ingest)", api.archivedAt && Date.now() - Date.parse(api.archivedAt) < 2 * H, `archive updated ${api.archivedAt ? new Date(api.archivedAt).toLocaleString("en-IN", { timeZone: "Asia/Kolkata" }) + " IST" : "never"}`);
 ok("api/signals returns items", Array.isArray(api.items) && api.items.length >= 50, `${api.items?.length} items`);
 const now = Date.now();
 const full0 = await (await fetch(`${BASE}/api/signals?limit=1000`)).json();

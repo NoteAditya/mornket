@@ -6,5 +6,5 @@ export async function GET(req: Request) {
   const v = u.searchParams.get("v"); const ch = u.searchParams.get("ch"); const e = u.searchParams.get("e");
   const feed = await getFeed();
   const items = feed.items.filter((s) => Date.parse(s.publishedAt) > since && (!v || s.verticals.includes(v as any)) && (!ch || s.channel === ch) && (!e || s.entities.includes(e))).slice(0, limit).map(slim);
-  return Response.json({ generatedAt: feed.generatedAt, channels: feed.channels.map(({ channel, state, count, checkedAt, note }) => ({ channel, state, count, checkedAt, note })), count: items.length, items }, { headers: { "cache-control": "public, s-maxage=90, stale-while-revalidate=300" } });
+  return Response.json({ generatedAt: feed.generatedAt, archivedAt: feed.archivedAt, channels: feed.channels.map(({ channel, state, count, checkedAt, note }) => ({ channel, state, count, checkedAt, note })), count: items.length, items }, { headers: { "cache-control": "public, s-maxage=90, stale-while-revalidate=300" } });
 }
