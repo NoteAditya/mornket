@@ -1,0 +1,247 @@
+[
+ {
+  "id": "c-greylock",
+  "name": "Greylock",
+  "url": "https://greylock.com/feed/",
+  "channel": "vc",
+  "scope": "broad"
+ },
+ {
+  "id": "c-kleiner",
+  "name": "Kleiner Perkins",
+  "url": "https://www.kleinerperkins.com/feed/",
+  "channel": "vc",
+  "scope": "broad"
+ },
+ {
+  "id": "c-yc",
+  "name": "Y Combinator",
+  "url": "https://www.ycombinator.com/blog/rss/",
+  "channel": "vc",
+  "scope": "broad"
+ },
+ {
+  "id": "c-index",
+  "name": "Index Ventures",
+  "url": "https://www.indexventures.com/perspectives/feed",
+  "channel": "vc",
+  "scope": "broad"
+ },
+ {
+  "id": "c-airstreet",
+  "name": "Air Street Capital",
+  "url": "https://press.airstreet.com/feed",
+  "channel": "vc",
+  "scope": "broad"
+ },
+ {
+  "id": "c-expview",
+  "name": "Exponential View",
+  "url": "https://www.exponentialview.co/feed",
+  "channel": "substack",
+  "scope": "broad"
+ },
+ {
+  "id": "c-chinai",
+  "name": "ChinAI",
+  "url": "https://chinai.substack.com/feed",
+  "channel": "substack",
+  "scope": "broad"
+ },
+ {
+  "id": "c-aisup",
+  "name": "AI Supremacy",
+  "url": "https://www.ai-supremacy.com/feed",
+  "channel": "substack",
+  "scope": "broad"
+ },
+ {
+  "id": "c-constphys",
+  "name": "Construction Physics",
+  "url": "https://www.construction-physics.com/feed",
+  "channel": "substack",
+  "scope": "broad"
+ },
+ {
+  "id": "c-latent",
+  "name": "Latent Space",
+  "url": "https://www.latent.space/feed",
+  "channel": "substack",
+  "scope": "broad"
+ },
+ {
+  "id": "c-dwarkesh",
+  "name": "Dwarkesh Podcast",
+  "url": "https://www.dwarkesh.com/feed",
+  "channel": "substack",
+  "scope": "broad"
+ },
+ {
+  "id": "c-hyperdim",
+  "name": "Hyperdimensional",
+  "url": "https://www.hyperdimensional.co/feed",
+  "channel": "substack",
+  "scope": "broad"
+ },
+ {
+  "id": "c-stratechery",
+  "name": "Stratechery",
+  "url": "https://stratechery.com/feed/",
+  "channel": "substack",
+  "scope": "broad"
+ },
+ {
+  "id": "c-semieng",
+  "name": "Semiconductor Engineering",
+  "url": "https://semiengineering.com/feed/",
+  "channel": "publisher",
+  "scope": "domain"
+ },
+ {
+  "id": "yt-figure",
+  "name": "Figure · YouTube",
+  "url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCYlq-KmwPjc1DtsGmthFqSQ",
+  "channel": "company",
+  "scope": "domain"
+ },
+ {
+  "id": "yt-bd",
+  "name": "Boston Dynamics · YouTube",
+  "url": "https://www.youtube.com/feeds/videos.xml?channel_id=UC7vVhkEfw4nOGp8TyDk7RcQ",
+  "channel": "company",
+  "scope": "domain"
+ },
+ {
+  "id": "yt-unitree",
+  "name": "Unitree · YouTube",
+  "url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCsMbp4V8oxzHCMdOUP-3oWw",
+  "channel": "company",
+  "scope": "domain"
+ },
+ {
+  "id": "yt-1x",
+  "name": "1X · YouTube",
+  "url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCSCB0UN0Xh4UD9YxtzcjLvg",
+  "channel": "company",
+  "scope": "domain"
+ },
+ {
+  "id": "yt-agility",
+  "name": "Agility · YouTube",
+  "url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCN-StetwWuVYf-MU2_NVj4A",
+  "channel": "company",
+  "scope": "domain"
+ },
+ {
+  "id": "yt-pi",
+  "name": "Physical Intelligence · YouTube",
+  "url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCCVlN4Yra0QOz71FeVHbXhA",
+  "channel": "company",
+  "scope": "domain"
+ },
+ {
+  "id": "yt-wayve",
+  "name": "Wayve · YouTube",
+  "url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCNERNUuB5kAj7rGGfhk0C3A",
+  "channel": "company",
+  "scope": "domain"
+ },
+ {
+  "id": "yt-waymo",
+  "name": "Waymo · YouTube",
+  "url": "https://www.youtube.com/feeds/videos.xml?channel_id=UCh5Yo6HN5b2Hco70HosIzZA",
+  "channel": "company",
+  "scope": "domain"
+ },
+ {
+  "id": "gh-groot",
+  "name": "GitHub · Isaac GR00T",
+  "url": "https://github.com/NVIDIA/Isaac-GR00T/releases.atom",
+  "channel": "github",
+  "scope": "domain"
+ },
+ {
+  "id": "gh-mujoco",
+  "name": "GitHub · MuJoCo",
+  "url": "https://github.com/google-deepmind/mujoco/releases.atom",
+  "channel": "github",
+  "scope": "domain"
+ },
+ {
+  "id": "gh-ros2",
+  "name": "GitHub · ROS 2",
+  "url": "https://github.com/ros2/ros2/releases.atom",
+  "channel": "github",
+  "scope": "domain"
+ },
+ {
+  "id": "gh-jetson",
+  "name": "GitHub · jetson-containers",
+  "url": "https://github.com/dusty-nv/jetson-containers/releases.atom",
+  "channel": "github",
+  "scope": "domain"
+ },
+ {
+  "id": "r-robotics",
+  "name": "r/robotics",
+  "url": "https://www.reddit.com/r/robotics/.rss",
+  "channel": "reddit",
+  "scope": "domain"
+ },
+ {
+  "id": "r-hardware",
+  "name": "r/hardware",
+  "url": "https://www.reddit.com/r/hardware/.rss",
+  "channel": "reddit",
+  "scope": "broad"
+ },
+ {
+  "id": "r-semis",
+  "name": "r/Semiconductors",
+  "url": "https://www.reddit.com/r/Semiconductors/.rss",
+  "channel": "reddit",
+  "scope": "domain"
+ },
+ {
+  "id": "r-selfdriving",
+  "name": "r/SelfDrivingCars",
+  "url": "https://www.reddit.com/r/SelfDrivingCars/.rss",
+  "channel": "reddit",
+  "scope": "domain"
+ },
+ {
+  "id": "r-humanoids",
+  "name": "r/humanoidrobots",
+  "url": "https://www.reddit.com/r/humanoidrobots/.rss",
+  "channel": "reddit",
+  "scope": "domain"
+ },
+ {
+  "id": "r-ros",
+  "name": "r/ROS",
+  "url": "https://www.reddit.com/r/ROS/.rss",
+  "channel": "reddit",
+  "scope": "domain"
+ },
+ {
+  "id": "r-ml",
+  "name": "r/MachineLearning",
+  "url": "https://www.reddit.com/r/MachineLearning/.rss",
+  "channel": "reddit",
+  "scope": "broad"
+ },
+ {
+  "id": "r-localllama",
+  "name": "r/LocalLLaMA",
+  "url": "https://www.reddit.com/r/LocalLLaMA/.rss",
+  "channel": "reddit",
+  "scope": "broad"
+ },
+ {
+  "id": "r-singularity",
+  "name": "r/singularity",
+  "url": "https://www.reddit.com/r/singularity/.rss",
+  "channel": "reddit",
+  "scope": "broad"
+ }
+]

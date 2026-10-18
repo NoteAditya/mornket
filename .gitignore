@@ -1,0 +1,12 @@
+.env*
+.vercel
+node_modules
+.next
+scratch
+artifacts/*.png
+!artifacts/.keep
+collector/*.env
+collector/state/
+*.log
+next-env.d.ts
+tsconfig.tsbuildinfo

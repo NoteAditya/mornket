@@ -1,0 +1,9 @@
+.env*
+.next
+node_modules
+scratch
+artifacts
+collector
+scripts
+docs
+*.log
