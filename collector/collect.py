@@ -146,6 +146,9 @@ def main() -> int:
     if dry:
         for it in fresh[:15]: print("  ", it["channel"], "|", it["source"], "|", it["title"][:90])
         return 0
+    last_f = STATE / "last_post"
+    if not fresh and last_f.exists() and now - float(last_f.read_text() or 0) < 3 * 3600:
+        print("nothing new; skipping post (archive still fresh)"); return 0
     url, tok = env.get("MORNKET_INGEST_URL"), env.get("MORNKET_INGEST_TOKEN")
     if not url or not tok:
         print("missing MORNKET_INGEST_URL / MORNKET_INGEST_TOKEN in", ENV_F); return 2
@@ -160,7 +163,7 @@ def main() -> int:
     if resp.get("ok"):
         for it in fresh: seen[it["_k"]] = now
         seen = {k: v for k, v in seen.items() if now - v < 10 * 86400}
-        SEEN_F.write_text(json.dumps(seen))
+        SEEN_F.write_text(json.dumps(seen)); last_f.write_text(str(now))
     return 0 if resp.get("ok") else 1
 
 

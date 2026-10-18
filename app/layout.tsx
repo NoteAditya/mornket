@@ -5,7 +5,6 @@ import { Header } from "@/components/Header";
 import { Footer } from "@/components/Footer";
 import { CommandK } from "@/components/CommandK";
 import { getFeed } from "@/lib/data";
-import { istTime } from "@/lib/format";
 
 const serif = Newsreader({ subsets: ["latin"], variable: "--font-serif", display: "swap", style: ["normal", "italic"], weight: ["400"] });
 const sans = IBM_Plex_Sans({ subsets: ["latin"], variable: "--font-sans", display: "swap", weight: ["400", "500", "600"] });
@@ -27,7 +26,7 @@ export default async function RootLayout({ children }: { children: React.ReactNo
     <html lang="en" className={`${serif.variable} ${sans.variable} ${mono.variable}`}>
       <body>
         <a className="skip" href="#main">Skip to content</a>
-        <Header stamp={`${istTime(feed.generatedAt)} IST`} />
+        <Header updatedAt={feed.generatedAt} />
         <main id="main">{children}</main>
         <Footer />
         <CommandK />
