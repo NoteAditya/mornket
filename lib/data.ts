@@ -15,7 +15,7 @@ export const getFeed = cache(async (): Promise<Feed> => {
   const extra = [...arch.values()].filter((c) => !live.channels.some((l) => l.channel === c.channel));
   const channels = [...live.channels.map((c) => ({ ...c, state: c.state === "live" || recent(arch.get(c.channel)) ? "live" as const : c.state })), ...extra]
     .map((c) => ({ ...c, count: items.filter((i) => i.channel === c.channel).length }));
-  for (const ch of ["x"] as Channel[]) if (!channels.some((c) => c.channel === ch)) channels.push({ channel: ch, state: "needs-access", checkedAt: new Date().toISOString(), note: "awaiting account access" });
+  for (const ch of ["x"] as Channel[]) if (!channels.some((c) => c.channel === ch)) channels.push({ channel: ch, state: "needs-access", checkedAt: new Date().toISOString(), note: "awaiting account access", count: 0 });
   return { items, generatedAt: new Date().toISOString(), liveSources: live.ok.length, failedSources: live.failed.length, channels, archivedAt: archive?.updatedAt };
 });
 
