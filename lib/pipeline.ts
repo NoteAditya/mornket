@@ -36,7 +36,8 @@ export function normalize(r: RawItem, nowMs = Date.now()): Signal | null {
   const verticals = tagVerticals(text);
   const entities = tagEntities(text);
   const scope = r.scope ?? "broad";
-  if (!isRelevant(title, summary, scope, verticals, entities)) return null;
+  const vcThesis = r.channel === "vc" && /\b(AI|robot\w*|hardware|chips?|semiconductor\w*|defen[cs]e|manufactur\w*|autonom\w*|industrial|energy|drones?|space|physical)\b/i.test(text);
+  if (!vcThesis && !isRelevant(title, summary, scope, verticals, entities)) return null;
   const hint = r.entityHint ?? SOURCE_ENTITY[r.sourceId];
   if (hint && ENTITY_BY_SLUG[hint] && !entities.includes(hint)) entities.push(hint);
   if (!verticals.includes("physical-ai") && entities.some(isPhysicalAIEntity)) verticals.push("physical-ai");
