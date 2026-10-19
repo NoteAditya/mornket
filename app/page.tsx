@@ -60,7 +60,7 @@ export default async function Home() {
                   <span className="when">{istTime(s.publishedAt)} IST</span>
                   {s.also.length ? <span className="tag">+{s.also.length} sources</span> : null}
                   <EntityTags slugs={s.entities} max={2} />
-                  <Link href={`/s/${s.id}`} className="tag" aria-label={`Signal page for ${s.title}`}>Share ↗</Link>
+                  <Link prefetch={false} href={`/s/${s.id}`} className="tag" aria-label={`Signal page for ${s.title}`}>Share ↗</Link>
                 </div>
               </article>
             ))}

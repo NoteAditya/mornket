@@ -26,7 +26,7 @@ export function SignalRow({ s, rel }: { s: Signal; rel?: string }) {
         <Source name={s.source} channel={s.channel} />
         <span style={{ display: "flex", gap: 10, alignItems: "center" }}>
           <Meter score={s.score} v={v} />
-          <Link className="ib" href={`/s/${s.id}`} aria-label="Open signal page" title="Signal page & share link">
+          <Link className="ib" prefetch={false} href={`/s/${s.id}`} aria-label="Open signal page" title="Signal page & share link">
             <svg width="14" height="14" viewBox="0 0 14 14" aria-hidden="true"><path d="M5.5 8.5l3-3M6 3.5l1-1a2.5 2.5 0 013.5 3.5l-1 1M8 10.5l-1 1A2.5 2.5 0 013.5 8l1-1" fill="none" stroke="currentColor" strokeWidth="1.3" strokeLinecap="round" /></svg>
           </Link>
         </span>

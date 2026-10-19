@@ -2,6 +2,15 @@ import type { Metadata } from "next";
 import Link from "next/link";
 import { notFound } from "next/navigation";
 import { getFeed } from "@/lib/data";
+import { readArchiveFresh } from "@/lib/store";
+import { idOf } from "@/lib/pipeline";
+import type { Signal } from "@/lib/types";
+
+// Find a signal by id, including ids of merged duplicates; fall back to an uncached archive read.
+async function findSignal(id: string, items: Signal[]): Promise<Signal | undefined> {
+  const hit = (list: Signal[]) => list.find((x) => x.id === id) ?? list.find((x) => x.also.some((a) => idOf(a.url) === id));
+  return hit(items) ?? hit((await readArchiveFresh())?.items ?? []);
+}
 import { Meter, Source, EntityTags } from "@/components/Bits";
 import { SignalRow } from "@/components/SignalRow";
 import { Share } from "@/components/Share";
@@ -12,14 +21,14 @@ export const dynamicParams = true;
 export async function generateStaticParams() { return []; }
 
 export async function generateMetadata({ params }: { params: Promise<{ id: string }> }): Promise<Metadata> {
-  const { id } = await params; const s = (await getFeed()).items.find((x) => x.id === id);
+  const { id } = await params; const s = await findSignal(id, (await getFeed()).items);
   return s ? { title: s.title, description: s.summary || `${s.source} · ${VERT_LABEL[s.verticals[0]]}` } : { title: "Signal" };
 }
 
 export default async function SignalPage({ params }: { params: Promise<{ id: string }> }) {
   const { id } = await params;
   const feed = await getFeed();
-  const s = feed.items.find((x) => x.id === id);
+  const s = await findSignal(id, feed.items);
   if (!s) notFound();
   const related = feed.items.filter((x) => x.id !== s.id && x.entities.some((e) => s.entities.includes(e))).slice(0, 6);
   return (
