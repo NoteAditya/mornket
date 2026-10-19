@@ -118,9 +118,10 @@ def fetch_x(env: dict) -> tuple[list[dict], dict | None]:
         text = re.sub(r"https?://t\.co/\S+", "", t.get("text") or "").strip()
         text = clean(text, 280)
         if not tid or not user or len(text) < 25: return
+        if text.startswith("@") or re.match(r"^\(?\d+/\d+\)?$", text[-6:].strip()): return  # skip replies and thread fragments
         m = t.get("metrics") or {}
         meta = hint.get(user.lower()) or hint.get(via.lower()) or {}
-        items.append({"title": text[:200], "summary": text, "url": f"https://x.com/{user}/status/{tid}", "publishedAt": t.get("createdAtISO") or t.get("createdAt"),
+        items.append({"title": text[:240], "summary": "", "url": f"https://x.com/{user}/status/{tid}", "publishedAt": t.get("createdAtISO") or t.get("createdAt"),
                       "source": f"X · @{user}", "sourceId": f"x-{user.lower()}", "channel": "x", "scope": meta.get("scope", "broad"),
                       "points": m.get("likes") if isinstance(m.get("likes"), int) else None, "author": f"@{user}",
                       "entityHint": meta.get("entity") or None,
