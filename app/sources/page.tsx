@@ -5,7 +5,7 @@ import { Source } from "@/components/Bits";
 import { istStamp } from "@/lib/format";
 
 export const revalidate = 600;
-export const metadata: Metadata = { title: "Sources & channels", description: "Every publisher, newsletter, lab, VC and community Mornket reads, and the live status of each channel." };
+export const metadata: Metadata = { title: "Sources & channels", description: "Every publisher, newsletter, lab, VC and community PhyAI Wire reads, and the live status of each channel." };
 const ORDER: Channel[] = ["publisher", "substack", "vc", "company", "arxiv", "github", "hn", "reddit", "x"];
 const STATE: Record<string, string> = { live: "Live", "needs-access": "Awaiting access", paused: "Paused", error: "Not responding" };
 
@@ -17,7 +17,7 @@ export default async function Sources() {
       <header className="ph">
         <p className="k">{SOURCES.length} direct feeds · no news aggregators</p>
         <h1>Sources &amp; channels</h1>
-        <p>Mornket reads publishers, newsletters, labs, VC firms and communities directly. Headlines always link to the original. Community posts (Reddit, Hacker News, X) are weighted lower than reporting.</p>
+        <p>PhyAI Wire reads publishers, newsletters, labs, VC firms and communities directly. Headlines always link to the original. Community posts (Reddit, Hacker News, X) are weighted lower than reporting.</p>
       </header>
       <div className="kpis" style={{ gridTemplateColumns: "repeat(auto-fit, minmax(180px, 1fr))" }}>
         {ORDER.map((c) => { const s = ch.get(c); return (

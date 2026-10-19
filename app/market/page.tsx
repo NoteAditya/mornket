@@ -37,7 +37,7 @@ export default async function Market() {
       <section aria-labelledby="flow-h">
         <div className="sh"><h2 id="flow-h">TAM → SAM → SOM</h2><span className="k"><span className="est-badge">SAM &amp; SOM are estimates</span></span></div>
         <div className="flow"><SankeyModel opts={opts} defaults={MODEL_DEFAULTS} /></div>
-        <p className="note">TAM is quoted from the selected source. SAM and SOM are Mornket&apos;s model, not published figures: they apply the two assumptions shown on the sliders. Defaults: 50% of value outside China (McKinsey&apos;s own split for 2040) and a 10% share for a single leading vendor.</p>
+        <p className="note">TAM is quoted from the selected source. SAM and SOM are PhyAI Wire&apos;s model, not published figures: they apply the two assumptions shown on the sliders. Defaults: 50% of value outside China (McKinsey&apos;s own split for 2040) and a 10% share for a single leading vendor.</p>
       </section>
 
       <section className="sec">

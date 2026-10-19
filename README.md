@@ -1,4 +1,6 @@
-# Mornket
+# PhyAI Wire
+
+Live at https://phyai-wire.vercel.app (formerly Mornket; mornket.vercel.app redirects pages here, `/api/*` still served on both).
 
 Signals for Physical AI, robotics and the hardware beneath them. Next.js 16 (App Router) on Vercel.
 

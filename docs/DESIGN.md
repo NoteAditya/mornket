@@ -1,7 +1,7 @@
-# Mornket — design notes
+# PhyAI Wire — design notes
 
 ## Concept: "Field Instrument"
-Mornket reads like a measuring instrument laid on a broadsheet: warm newsprint paper, dense ink
+PhyAI Wire reads like a measuring instrument laid on a broadsheet: warm newsprint paper, dense ink
 typography, and dark "scope" panels where the live readings sit. It should feel like a
 signal desk, not a SaaS dashboard: no gradients-on-cards, no glassmorphism, no stock icons.
 
@@ -18,6 +18,10 @@ signal desk, not a SaaS dashboard: no gradients-on-cards, no glassmorphism, no s
 
 Type: **Newsreader** (serif headlines and figures), **IBM Plex Sans** (UI/body),
 **IBM Plex Mono** (metadata, timestamps, labels). All via `next/font` with `display: swap`.
+
+## Wordmark
+"PhyAI" set in Plex Sans semibold, followed by "WIRE" in Plex Mono caps reversed out of an ink tag, like a
+wire-service slug (AP/Reuters style). The amber pulse mark stays as the icon.
 
 ## Signature components
 - **Ruler section heads** (`.sh`): a 1px ink rule with a 24px tick pattern above every section title.

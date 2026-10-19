@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Mornket box collector.
+"""PhyAI Wire box collector (formerly Mornket).
 
 Uses the Agent Reach toolchain installed on the box (feedparser for RSS/Atom,
 yt-dlp-resolved YouTube channel feeds, public GitHub Atom feeds, Reddit public
@@ -23,7 +23,7 @@ HERE = Path(__file__).resolve().parent
 STATE = HERE / "state"; STATE.mkdir(exist_ok=True)
 SEEN_F = STATE / "seen.json"
 ENV_F = Path(os.environ.get("MORNKET_ENV", Path.home() / ".config/mornket/collector.env"))
-UA = "MornketCollector/1.0 (+https://mornket.vercel.app/sources)"
+UA = "PhyAIWireCollector/1.0 (+https://phyai-wire.vercel.app/sources)"
 WINDOW_S = 4 * 86400  # only push items from the last 4 days
 
 X_QUERIES = [  # search is a fallback only (twitter-cli 0.8.5 search currently returns 404); one query per run

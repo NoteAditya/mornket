@@ -1,5 +1,5 @@
 #!/usr/bin/env node
-// End-to-end smoke test for Mornket. Usage:
+// End-to-end smoke test for PhyAI Wire. Usage:
 //   node scripts/e2e.mjs [baseUrl] [--ingest-env ~/.config/mornket/collector.env] [--expect-box]
 // Checks pages (desktop + mobile, console errors), feed freshness per channel, filters, Cmd-K,
 // watchlist, share links, entity pages, deals + market charts, ingest/cron auth, internal link crawl
@@ -9,7 +9,7 @@ import { readFileSync, existsSync } from "node:fs";
 import { homedir } from "node:os";
 
 const args = process.argv.slice(2);
-const BASE = (args.find((a) => /^https?:/.test(a)) || "https://mornket.vercel.app").replace(/\/$/, "");
+const BASE = (args.find((a) => /^https?:/.test(a)) || "https://phyai-wire.vercel.app").replace(/\/$/, "");
 const envPath = (args[args.indexOf("--ingest-env") + 1] && args.includes("--ingest-env")) ? args[args.indexOf("--ingest-env") + 1].replace(/^~/, homedir()) : `${homedir()}/.config/mornket/collector.env`;
 const EXPECT_BOX = args.includes("--expect-box");
 const results = []; let failed = 0;

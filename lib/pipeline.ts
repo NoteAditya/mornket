@@ -5,7 +5,7 @@ import type { RawItem, Signal, Category, ChannelStatus } from "./types";
 import { parseFeed } from "./parse";
 import { tagVerticals, tagCategories, tagEntities, isRelevant, entityTier, extractFunding, isPhysicalAIEntity } from "./tag";
 
-const UA = "Mozilla/5.0 (compatible; MornketSignals/2.0; +https://mornket.vercel.app)";
+const UA = "Mozilla/5.0 (compatible; PhyAIWire/2.0; +https://phyai-wire.vercel.app)";
 export const WINDOW_DAYS = 21;
 
 export function canonical(u: string) {

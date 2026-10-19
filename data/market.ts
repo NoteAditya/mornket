@@ -1,4 +1,4 @@
-// Published market estimates. Each figure is quoted from its source; nothing here is Mornket's own number.
+// Published market estimates. Each figure is quoted from its source; nothing here is PhyAI Wire's own number.
 import type { Src } from "./entities";
 const s = (name: string, url: string, date: string): Src => ({ name, url, date });
 
@@ -44,7 +44,7 @@ export const ANNUAL_ROBOTICS_FUNDING = [
 ];
 export const ANNUAL_SOURCE = s("Crunchbase News", "https://news.crunchbase.com/robotics/startup-venture-funding-surges-2026-data/", "2026-06-22");
 
-// Mornket reference model (an ESTIMATE). Defaults are documented on /market.
+// PhyAI Wire reference model (an ESTIMATE). Defaults are documented on /market.
 export const MODEL_DEFAULTS = { tamB: 370, nonChinaShare: 0.5, somShare: 0.1 };
 export const MODEL_SOURCES = {
   tam: ESTIMATES.find((e) => e.id === "mck-2040")!.source,

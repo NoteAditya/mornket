@@ -1,4 +1,4 @@
-/* Mornket v2 — "Field Instrument". See docs/DESIGN.md */
+/* PhyAI Wire (formerly Mornket) — "Field Instrument". See docs/DESIGN.md */
 :root {
   --paper: #f3f0e8; --paper-2: #ebe7dc; --card: #fbfaf6; --ink: #151410; --ink-2: #4f4b42; --ink-3: #7a7569;
   --rule: #dcd6c7; --rule-2: #c9c2b0; --pai: #2f43e6; --rob: #e2541c; --hw: #13805a; --hot: #e2541c;
@@ -29,6 +29,8 @@ img, svg { display: block; }
 .hd-in { display: flex; align-items: center; gap: 20px; height: 58px; }
 .brand { display: flex; align-items: center; gap: 10px; font: 600 17px/1 var(--sans); letter-spacing: -.02em; }
 .brand:hover { text-decoration: none; }
+.wm { display: inline-flex; align-items: center; gap: 5px; font: 600 18px/1 var(--sans); letter-spacing: -.025em; }
+.wm b { font: 600 10.5px/1 var(--mono); letter-spacing: .14em; text-transform: uppercase; color: var(--paper); background: var(--ink); padding: 4px 5px 3px 6px; border-radius: 2px; position: relative; top: -1px; }
 .brand small { font: 500 10px/1 var(--mono); letter-spacing: .08em; color: var(--ink-3); text-transform: uppercase; border-left: 1px solid var(--rule-2); padding-left: 10px; }
 .nav { display: flex; gap: 2px; margin-left: 8px; }
 .nav a { font: 500 13.5px/1 var(--sans); padding: 9px 11px; border-radius: var(--r); color: var(--ink-2); }

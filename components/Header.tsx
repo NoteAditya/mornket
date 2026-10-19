@@ -23,7 +23,7 @@ export function Header({ updatedAt }: { updatedAt: string }) {
   return (
     <header className="hd">
       <div className="wrap hd-in">
-        <Link href="/" className="brand" aria-label="Mornket home"><Logo /> Mornket <small>Physical AI · Robotics · Hardware</small></Link>
+        <Link href="/" className="brand" aria-label="PhyAI Wire home"><Logo /><span className="wm">PhyAI<b>Wire</b></span> <small>Physical AI · Robotics · Hardware</small></Link>
         <nav className="nav" aria-label="Primary">
           {NAV.map(([h, l]) => <Link key={h} href={h} aria-current={cur(h) ? "page" : undefined}>{l}</Link>)}
         </nav>
