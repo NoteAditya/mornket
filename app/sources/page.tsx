@@ -28,7 +28,7 @@ export default async function Sources() {
         <section key={c} className="sec">
           <div className="sh"><h2>{CHANNEL_LABEL[c]}</h2><span className="n">{list.length}</span></div>
           <ul className="ents" style={{ listStyle: "none", padding: 0, margin: 0 }}>
-            {list.map((s) => <li key={s.id} className="card" style={{ padding: "12px 14px", display: "flex", justifyContent: "space-between", alignItems: "center", gap: 10 }}><a href={s.home} target="_blank" rel="noopener noreferrer"><Source name={s.name} channel={s.channel} /></a><span className="k">{s.scope === "domain" ? "On-topic" : "Filtered"}</span></li>)}
+            {list.map((s) => <li key={s.id} className="card" style={{ padding: "12px 14px", display: "flex", justifyContent: "space-between", alignItems: "center", gap: 10 }}><a href={s.home} target="_blank" rel="noopener noreferrer nofollow"><Source name={s.name} channel={s.channel} /></a><span className="k">{s.scope === "domain" ? "On-topic" : "Filtered"}</span></li>)}
           </ul>
         </section>
       ); })}

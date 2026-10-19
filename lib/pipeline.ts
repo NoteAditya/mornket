@@ -1,3 +1,4 @@
+import { safeUrl } from "./security";
 import { ENTITY_BY_SLUG } from "@/data/entities";
 import { createHash } from "node:crypto";
 import { SOURCES, ALL_SOURCES, type Source } from "@/data/sources";
@@ -26,6 +27,8 @@ const CAT_W: Record<Category, number> = { funding: 0.6, deal: 0.6, product: 0.35
 
 const SOURCE_ENTITY: Record<string, string> = { a16z: "a16z", sequoia: "sequoia", lux: "lux-capital", "c-kleiner": "kleiner-perkins", "yt-figure": "figure", "yt-bd": "boston-dynamics", "yt-unitree": "unitree", "yt-1x": "1x", "yt-agility": "agility-robotics", "yt-pi": "physical-intelligence", "yt-wayve": "wayve", "yt-waymo": "waymo", "yt-nvidia": "nvidia" };
 export function normalize(r: RawItem, nowMs = Date.now()): Signal | null {
+  const url = safeUrl(r.url); if (!url) return null; // only http(s) links ever reach the UI
+  r = { ...r, url, discussUrl: safeUrl(r.discussUrl) };
   const title = r.title.trim().slice(0, 300);
   if (!title || title.length < 12) return null;
   const summary = (r.summary || "").slice(0, 260);

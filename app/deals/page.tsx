@@ -48,7 +48,7 @@ export default async function Deals() {
         <div className="sh"><h2>Detected on the wire</h2><span className="k">Auto-extracted from headlines · verify before use</span></div>
         {wire.length ? <ul className="wire">{wire.map((s) => (
           <li key={s.id}><div className="amt">{usd(s.funding!.amountM)}<small>{istDay(s.publishedAt)}</small></div>
-            <div><a className="t" href={s.url} target="_blank" rel="noopener noreferrer">{s.title}</a><div className="m"><span className="flag u">Unverified</span><Source name={s.source} channel={s.channel} /><Link className="when" href={`/s/${s.id}`}>Signal ↗</Link></div></div></li>
+            <div><a className="t" href={s.url} target="_blank" rel="noopener noreferrer nofollow">{s.title}</a><div className="m"><span className="flag u">Unverified</span><Source name={s.source} channel={s.channel} /><Link className="when" href={`/s/${s.id}`}>Signal ↗</Link></div></div></li>
         ))}</ul> : <p className="empty">No funding headlines in the current window.</p>}
       </section>
 
@@ -66,7 +66,7 @@ export default async function Deals() {
               <td>{d.segment}</td>
               <td>{d.leads.length ? d.leads.map((l, i) => { const s = investorSlug(l); return <span key={l}>{i ? ", " : ""}{s ? <Link href={`/e/${s}`}>{l}</Link> : l}</span>; }) : "—"}</td>
               <td><span className={`flag ${d.status === "closed" ? "v" : d.status === "pending" ? "r" : "u"}`}>{d.status}</span></td>
-              <td><a href={d.source.url} target="_blank" rel="noopener noreferrer">{d.source.name} ↗</a></td>
+              <td><a href={d.source.url} target="_blank" rel="noopener noreferrer nofollow">{d.source.name} ↗</a></td>
             </tr>
           ))}</tbody>
         </table></div>

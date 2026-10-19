@@ -46,14 +46,14 @@ export default async function SignalPage({ params }: { params: Promise<{ id: str
           <EntityTags slugs={s.entities} max={8} />
         </div>
         <div style={{ display: "flex", gap: 10, marginTop: 26, flexWrap: "wrap" }}>
-          <a className="btn pri" href={s.url} target="_blank" rel="noopener noreferrer">Read at {s.source} ↗</a>
-          {s.discussUrl ? <a className="btn" href={s.discussUrl} target="_blank" rel="noopener noreferrer">Discussion ↗</a> : null}
+          <a className="btn pri" href={s.url} target="_blank" rel="noopener noreferrer nofollow">Read at {s.source} ↗</a>
+          {s.discussUrl ? <a className="btn" href={s.discussUrl} target="_blank" rel="noopener noreferrer nofollow">Discussion ↗</a> : null}
           <Share path={`/s/${s.id}`} title={s.title} />
         </div>
         {s.also.length ? (
           <section style={{ marginTop: 40 }}>
             <div className="sh"><h2>Also reported by</h2><span className="n">{s.also.length}</span></div>
-            <ul className="wire">{s.also.map((a) => <li key={a.url} style={{ gridTemplateColumns: "1fr" }}><a href={a.url} target="_blank" rel="noopener noreferrer"><Source name={a.source} channel={a.channel} /></a></li>)}</ul>
+            <ul className="wire">{s.also.map((a) => <li key={a.url} style={{ gridTemplateColumns: "1fr" }}><a href={a.url} target="_blank" rel="noopener noreferrer nofollow"><Source name={a.source} channel={a.channel} /></a></li>)}</ul>
           </section>
         ) : null}
       </article>

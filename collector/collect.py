@@ -163,9 +163,25 @@ def key(url: str) -> str:
     return hashlib.sha1(u.encode()).hexdigest()[:16]
 
 
+def _install_redaction(env: dict) -> None:
+    """Never let a secret reach stdout/logs: mask any configured token or cookie value."""
+    import builtins
+    secrets = [v for k, v in env.items() if v and len(v) >= 8 and any(t in k for t in ("TOKEN", "CT0", "SECRET", "COOKIE"))]
+    raw_print = builtins.print
+    def safe_print(*a, **kw):
+        out = []
+        for x in a:
+            t = str(x)
+            for sv in secrets: t = t.replace(sv, "[redacted]")
+            out.append(t)
+        raw_print(*out, **kw)
+    builtins.print = safe_print
+
+
 def main() -> int:
     dry = "--dry-run" in sys.argv
     env = load_env()
+    _install_redaction(env)
     sources = json.loads((HERE / "sources.json").read_text())
     seen: dict[str, float] = json.loads(SEEN_F.read_text()) if SEEN_F.exists() else {}
     now = time.time()

@@ -33,10 +33,10 @@ export default async function EntityPage({ params }: { params: Promise<{ slug: s
           <p className="k"><Link href="/entities">Entities</Link> / {KL[e.kind]}{e.segment ? ` · ${e.segment}` : ""}</p>
           <h1>{e.name}</h1>
           <p className="focus">{e.focus}</p>
-          <p className="cite">Source: <a href={e.focusSource.url} target="_blank" rel="noopener noreferrer">{e.focusSource.name}</a> · {fmtDate(e.focusSource.date)}</p>
+          <p className="cite">Source: <a href={e.focusSource.url} target="_blank" rel="noopener noreferrer nofollow">{e.focusSource.name}</a> · {fmtDate(e.focusSource.date)}</p>
           <div style={{ display: "flex", gap: 8, marginTop: 22, flexWrap: "wrap", alignItems: "center" }}>
             <WatchStar slug={e.slug} name={e.name} label />
-            {e.site ? <a className="btn" href={e.site} target="_blank" rel="noopener noreferrer">Website ↗</a> : null}
+            {e.site ? <a className="btn" href={e.site} target="_blank" rel="noopener noreferrer nofollow">Website ↗</a> : null}
             <Link className="btn" href={`/signals?e=${e.slug}&range=21d`}>All signals</Link>
             {e.verticals.map((v) => <span key={v} className="tag"><VKey v={v} />{VERT_LABEL[v]}</span>)}
           </div>
@@ -54,7 +54,7 @@ export default async function EntityPage({ params }: { params: Promise<{ slug: s
           <div className="sh"><h2>Sourced facts</h2><span className="k">Each with source &amp; date</span></div>
           <table className="facts"><tbody>
             {facts.map((f, i) => (
-              <tr key={i}><th scope="row">{f.label}</th><td>{f.value}<br /><span className="cite"><a href={f.source.url} target="_blank" rel="noopener noreferrer">{f.source.name}</a> · {fmtDate(f.source.date)}</span></td></tr>
+              <tr key={i}><th scope="row">{f.label}</th><td>{f.value}<br /><span className="cite"><a href={f.source.url} target="_blank" rel="noopener noreferrer nofollow">{f.source.name}</a> · {fmtDate(f.source.date)}</span></td></tr>
             ))}
           </tbody></table>
         </section>
@@ -64,7 +64,7 @@ export default async function EntityPage({ params }: { params: Promise<{ slug: s
         <section className="sec">
           <div className="sh"><h2>Deals</h2><span className="n">{deals.length}</span></div>
           <div className="tbl-wrap"><table className="tbl"><thead><tr><th>Date</th><th>Round</th><th>Amount</th><th>Valuation</th><th>Lead</th><th>Status</th><th>Source</th></tr></thead><tbody>
-            {deals.map((d) => <tr key={d.id} className={d.status === "reported" ? "rep" : ""}><td className="n">{fmtDate(d.date)}</td><td>{d.round}</td><td className="n">{usd(d.amountM)}</td><td className="n">{d.valuationB ? `$${d.valuationB}B` : "—"}</td><td>{d.leads.join(", ") || "—"}</td><td>{d.status}</td><td><a href={d.source.url} target="_blank" rel="noopener noreferrer">{d.source.name} ↗</a></td></tr>)}
+            {deals.map((d) => <tr key={d.id} className={d.status === "reported" ? "rep" : ""}><td className="n">{fmtDate(d.date)}</td><td>{d.round}</td><td className="n">{usd(d.amountM)}</td><td className="n">{d.valuationB ? `$${d.valuationB}B` : "—"}</td><td>{d.leads.join(", ") || "—"}</td><td>{d.status}</td><td><a href={d.source.url} target="_blank" rel="noopener noreferrer nofollow">{d.source.name} ↗</a></td></tr>)}
           </tbody></table></div>
         </section>
       ) : null}

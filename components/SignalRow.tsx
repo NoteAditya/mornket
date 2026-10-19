@@ -13,7 +13,7 @@ export function SignalRow({ s, rel }: { s: Signal; rel?: string }) {
         <span className="d" suppressHydrationWarning>{istDay(s.publishedAt).toUpperCase()} · IST{rel ? ` · ${rel}` : ""}</span>
       </div>
       <div>
-        <h3><a href={s.url} target="_blank" rel="noopener noreferrer">{s.title}</a></h3>
+        <h3><a href={s.url} target="_blank" rel="noopener noreferrer nofollow">{s.title}</a></h3>
         {s.summary ? <p>{s.summary}</p> : null}
         <div className="tags">
           {s.categories.slice(0, 2).map((c) => <span key={c} className="tag">{CAT_LABEL[c]}</span>)}

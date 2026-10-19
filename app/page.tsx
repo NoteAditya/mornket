@@ -53,7 +53,7 @@ export default async function Home() {
             {top.map((s, i) => (
               <article key={s.id} className={`bi${i === 0 ? " lead" : ""}`}>
                 <div className="no"><span>{String(i + 1).padStart(2, "0")} · {s.categories[0] ? CAT_LABEL[s.categories[0]] : VERT_LABEL[s.verticals[0]]}</span><Meter score={s.score} /></div>
-                <h3><a href={s.url} target="_blank" rel="noopener noreferrer">{s.title}</a></h3>
+                <h3><a href={s.url} target="_blank" rel="noopener noreferrer nofollow">{s.title}</a></h3>
                 {s.summary ? <p>{s.summary}</p> : null}
                 <div className="meta">
                   <Source name={s.source} channel={s.channel} />
@@ -87,7 +87,7 @@ export default async function Home() {
               {wireDetected.map((s) => (
                 <li key={s.id}>
                   <div className="amt">{usd(s.funding!.amountM)}<small>{istDay(s.publishedAt)}</small></div>
-                  <div><a className="t" href={s.url} target="_blank" rel="noopener noreferrer">{s.title}</a>
+                  <div><a className="t" href={s.url} target="_blank" rel="noopener noreferrer nofollow">{s.title}</a>
                     <div className="m"><span className="flag u" title="Detected from a headline; not yet verified">Detected</span><Source name={s.source} channel={s.channel} /></div></div>
                 </li>
               ))}
@@ -95,7 +95,7 @@ export default async function Home() {
                 <li key={d.id}>
                   <div className="amt">{usd(d.amountM)}<small>{fmtDate(d.date)}</small></div>
                   <div><span className="t">{d.entity ? <Link href={`/e/${d.entity}`}>{d.company}</Link> : d.company} · {d.round}{d.valuationB ? ` at $${d.valuationB}B` : ""}</span>
-                    <div className="m"><span className="flag v">Sourced</span><a className="when" href={d.source.url} target="_blank" rel="noopener noreferrer">{d.source.name} ↗</a>{d.leads.length ? <span className="when">Lead: {d.leads.join(", ")}</span> : null}</div></div>
+                    <div className="m"><span className="flag v">Sourced</span><a className="when" href={d.source.url} target="_blank" rel="noopener noreferrer nofollow">{d.source.name} ↗</a>{d.leads.length ? <span className="when">Lead: {d.leads.join(", ")}</span> : null}</div></div>
                 </li>
               ))}
             </ul>
@@ -113,7 +113,7 @@ export default async function Home() {
                   <h3><VKey v={v} />{VERT_LABEL[v]}<Link href={`/signals?v=${v}`}>See all</Link></h3>
                   <ul className="mini">
                     {l.map((s) => (
-                      <li key={s.id}><a className="t" href={s.url} target="_blank" rel="noopener noreferrer">{s.title}</a>
+                      <li key={s.id}><a className="t" href={s.url} target="_blank" rel="noopener noreferrer nofollow">{s.title}</a>
                         <div className="m"><Meter score={s.score} v={v} /><Source name={s.source} channel={s.channel} /><span className="when">{istTime(s.publishedAt)}</span></div></li>
                     ))}
                   </ul>

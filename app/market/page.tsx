@@ -46,7 +46,7 @@ export default async function Market() {
           <div className="kpi"><span className="k">Funding headlines · 7d</span><div className="v">{fund7}</div><div className="s">Signals tagged funding</div></div>
           <div className="kpi"><span className="k">Rounds detected · 7d</span><div className="v">{det7.length}</div><div className="s">{usd(det7.reduce((a, s) => a + s.funding!.amountM, 0))} headline total, unverified</div></div>
           <div className="kpi"><span className="k">Sourced capital · 2026</span><div className="v">{usd(y26)}</div><div className="s"><Link href="/deals">Deals tracker</Link> · closed rounds</div></div>
-          <div className="kpi"><span className="k">Robotics VC · 2026 YTD</span><div className="v">$18.8B</div><div className="s"><a href={ANNUAL_SOURCE.url} target="_blank" rel="noopener noreferrer">Crunchbase News</a>, to 22 Jun 2026</div></div>
+          <div className="kpi"><span className="k">Robotics VC · 2026 YTD</span><div className="v">$18.8B</div><div className="s"><a href={ANNUAL_SOURCE.url} target="_blank" rel="noopener noreferrer nofollow">Crunchbase News</a>, to 22 Jun 2026</div></div>
         </div>
       </section>
 
@@ -57,7 +57,7 @@ export default async function Market() {
           {sorted.map((e) => (
             <li key={e.id}>
               <span className="f">{e.firm}<small>{e.horizon} · published {fmtDate(e.published)}</small></span>
-              <span className="b">{e.scope}. {e.basis} <a className="cite" href={e.source.url} target="_blank" rel="noopener noreferrer">{e.source.name} ↗</a></span>
+              <span className="b">{e.scope}. {e.basis} <a className="cite" href={e.source.url} target="_blank" rel="noopener noreferrer nofollow">{e.source.name} ↗</a></span>
               <span className="v">{e.valueB >= 1000 ? `$${+(e.valueB / 1000).toFixed(1)}T` : `$${e.valueB}B`}</span>
             </li>
           ))}
@@ -68,12 +68,12 @@ export default async function Market() {
         <section>
           <div className="sh"><h2>Robotics venture funding</h2><span className="k">Crunchbase News</span></div>
           <div className="card panel"><HBars label="Annual robotics startup funding" data={ANNUAL_ROBOTICS_FUNDING.map((a) => ({ k: `${a.year} · ${a.note}`, v: a.valueB * 1000 }))} color="var(--rob)" />
-            <p className="cite" style={{ marginTop: 10 }}>Source: <a href={ANNUAL_SOURCE.url} target="_blank" rel="noopener noreferrer">{ANNUAL_SOURCE.name}</a> · {fmtDate(ANNUAL_SOURCE.date)}</p></div>
+            <p className="cite" style={{ marginTop: 10 }}>Source: <a href={ANNUAL_SOURCE.url} target="_blank" rel="noopener noreferrer nofollow">{ANNUAL_SOURCE.name}</a> · {fmtDate(ANNUAL_SOURCE.date)}</p></div>
         </section>
         <section>
           <div className="sh"><h2>Ground truth today</h2><span className="k">Units &amp; revenue</span></div>
           <table className="facts"><tbody>
-            {STATS.map((s) => <tr key={s.id}><th scope="row">{s.label}</th><td><span className="serif" style={{ fontSize: 22 }}>{s.value}</span>{s.sub ? <span className="muted"> · {s.sub}</span> : null}<br /><span className="cite"><a href={s.source.url} target="_blank" rel="noopener noreferrer">{s.source.name}</a> · {fmtDate(s.source.date)}</span></td></tr>)}
+            {STATS.map((s) => <tr key={s.id}><th scope="row">{s.label}</th><td><span className="serif" style={{ fontSize: 22 }}>{s.value}</span>{s.sub ? <span className="muted"> · {s.sub}</span> : null}<br /><span className="cite"><a href={s.source.url} target="_blank" rel="noopener noreferrer nofollow">{s.source.name}</a> · {fmtDate(s.source.date)}</span></td></tr>)}
           </tbody></table>
         </section>
       </div>

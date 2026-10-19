@@ -36,7 +36,7 @@ export function CommandK() {
   }, [q, docs]);
   useEffect(() => setSel(0), [q]);
   if (!open) return null;
-  const go = (d: Doc) => { setOpen(false); setQ(""); if (d.ext) window.open(d.href, "_blank", "noopener"); else r.push(d.href); };
+  const go = (d: Doc) => { setOpen(false); setQ(""); if (d.ext) window.open(d.href, "_blank", "noopener,noreferrer"); else r.push(d.href); };
   return (
     <div className="cmdk-back" onClick={() => setOpen(false)}>
       <div className="cmdk" role="dialog" aria-modal="true" aria-label="Search" onClick={(e) => e.stopPropagation()}>

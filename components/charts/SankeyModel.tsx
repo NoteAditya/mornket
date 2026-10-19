@@ -50,7 +50,7 @@ export function SankeyModel({ opts, defaults }: { opts: TamOpt[]; defaults: { no
       <div className="ctl">
         <label>TAM basis
           <select value={tamId} onChange={(e) => setTam(e.target.value)}>{opts.map((o) => <option key={o.id} value={o.id}>{o.label} · {fmt(o.valueB)}</option>)}</select>
-          <span style={{ textTransform: "none", letterSpacing: 0 }}>Source: <a href={tam.url} target="_blank" rel="noopener noreferrer" style={{ color: "var(--scope-ink)", textDecoration: "underline" }}>{tam.src}</a></span>
+          <span style={{ textTransform: "none", letterSpacing: 0 }}>Source: <a href={tam.url} target="_blank" rel="noopener noreferrer nofollow" style={{ color: "var(--scope-ink)", textDecoration: "underline" }}>{tam.src}</a></span>
         </label>
         <label>Share of value outside China <output>{Math.round(nc * 100)}%</output>
           <input type="range" min={0.2} max={0.8} step={0.05} value={nc} onChange={(e) => setNc(+e.target.value)} aria-valuetext={`${Math.round(nc * 100)} percent`} />

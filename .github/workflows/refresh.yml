@@ -13,5 +13,5 @@ jobs:
         env:
           TOKEN: ${{ secrets.MORNKET_REFRESH_TOKEN }}
         run: |
-          curl -fsS --max-time 90 -H "Authorization: Bearer $TOKEN" https://phyai-wire.vercel.app/api/cron/refresh | tee /tmp/out.json
+          curl -fsS --max-time 90 -X POST -H "Authorization: Bearer $TOKEN" https://phyai-wire.vercel.app/api/cron/refresh | tee /tmp/out.json
           grep -q '"ok":true' /tmp/out.json
