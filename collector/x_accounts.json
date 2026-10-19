@@ -1,0 +1,271 @@
+{
+ "verified": "2026-10-19",
+ "note": "Each handle checked with `twitter user <handle>` on 19 Oct 2026 (exists, matching name/bio). Excluded: neura_robotics, AgiBot_zhiyuan, TSMC, pathak2206, jimkeller_ (not found); SaronicTech, lightmatter, GroqInc (not the official accounts).",
+ "accounts": [
+  {
+   "handle": "Figure_robot",
+   "entity": "figure",
+   "scope": "domain"
+  },
+  {
+   "handle": "1x_tech",
+   "entity": "1x",
+   "scope": "domain"
+  },
+  {
+   "handle": "physical_int",
+   "entity": "physical-intelligence",
+   "scope": "domain"
+  },
+  {
+   "handle": "SkildAI",
+   "entity": "skild-ai",
+   "scope": "domain"
+  },
+  {
+   "handle": "agilityrobotics",
+   "entity": "agility-robotics",
+   "scope": "domain"
+  },
+  {
+   "handle": "BostonDynamics",
+   "entity": "boston-dynamics",
+   "scope": "domain"
+  },
+  {
+   "handle": "UnitreeRobotics",
+   "entity": "unitree",
+   "scope": "domain"
+  },
+  {
+   "handle": "Apptronik",
+   "entity": "apptronik",
+   "scope": "domain"
+  },
+  {
+   "handle": "NVIDIARobotics",
+   "entity": "nvidia",
+   "scope": "domain"
+  },
+  {
+   "handle": "GoogleDeepMind",
+   "entity": "google-deepmind",
+   "scope": "broad"
+  },
+  {
+   "handle": "Tesla_Optimus",
+   "entity": "tesla",
+   "scope": "domain"
+  },
+  {
+   "handle": "Waymo",
+   "entity": "waymo",
+   "scope": "domain"
+  },
+  {
+   "handle": "wayve_ai",
+   "entity": "wayve",
+   "scope": "domain"
+  },
+  {
+   "handle": "theworldlabs",
+   "entity": "world-labs",
+   "scope": "domain"
+  },
+  {
+   "handle": "FieldAI_",
+   "entity": "fieldai",
+   "scope": "domain"
+  },
+  {
+   "handle": "sundayrobotics",
+   "entity": "sunday-robotics",
+   "scope": "domain"
+  },
+  {
+   "handle": "GalbotRobotics",
+   "entity": "galbot",
+   "scope": "domain"
+  },
+  {
+   "handle": "AppliedInt",
+   "entity": "applied-intuition",
+   "scope": "domain"
+  },
+  {
+   "handle": "anduriltech",
+   "entity": "anduril",
+   "scope": "domain"
+  },
+  {
+   "handle": "shieldaitech",
+   "entity": "shield-ai",
+   "scope": "domain"
+  },
+  {
+   "handle": "zipline",
+   "entity": "zipline",
+   "scope": "domain"
+  },
+  {
+   "handle": "cerebras",
+   "entity": "cerebras",
+   "scope": "domain"
+  },
+  {
+   "handle": "Etched",
+   "entity": "etched",
+   "scope": "domain"
+  },
+  {
+   "handle": "tenstorrent",
+   "entity": "tenstorrent",
+   "scope": "domain"
+  },
+  {
+   "handle": "nvidia",
+   "entity": "nvidia",
+   "scope": "broad"
+  },
+  {
+   "handle": "AMD",
+   "entity": "amd",
+   "scope": "broad"
+  },
+  {
+   "handle": "Qualcomm",
+   "entity": "qualcomm",
+   "scope": "broad"
+  },
+  {
+   "handle": "HesaiTech",
+   "entity": "hesai",
+   "scope": "domain"
+  },
+  {
+   "handle": "SemiAnalysis_",
+   "entity": null,
+   "scope": "domain"
+  },
+  {
+   "handle": "dylan522p",
+   "entity": null,
+   "scope": "domain"
+  },
+  {
+   "handle": "LeRobotHF",
+   "entity": null,
+   "scope": "domain"
+  },
+  {
+   "handle": "NVIDIAAI",
+   "entity": "nvidia",
+   "scope": "broad"
+  },
+  {
+   "handle": "adcock_brett",
+   "entity": "brett-adcock",
+   "scope": "broad"
+  },
+  {
+   "handle": "svlevine",
+   "entity": "sergey-levine",
+   "scope": "broad"
+  },
+  {
+   "handle": "DrJimFan",
+   "entity": null,
+   "scope": "broad"
+  },
+  {
+   "handle": "karpathy",
+   "entity": null,
+   "scope": "broad"
+  },
+  {
+   "handle": "chelseabfinn",
+   "entity": "chelsea-finn",
+   "scope": "broad"
+  },
+  {
+   "handle": "hausman_k",
+   "entity": "karol-hausman",
+   "scope": "broad"
+  },
+  {
+   "handle": "kvogt",
+   "entity": "kyle-vogt",
+   "scope": "broad"
+  },
+  {
+   "handle": "berntbornich",
+   "entity": "bernt-bornich",
+   "scope": "broad"
+  },
+  {
+   "handle": "drfeifei",
+   "entity": "fei-fei-li",
+   "scope": "broad"
+  },
+  {
+   "handle": "alexgkendall",
+   "entity": "alex-kendall",
+   "scope": "broad"
+  },
+  {
+   "handle": "JonathanRoss321",
+   "entity": "jonathan-ross",
+   "scope": "broad"
+  },
+  {
+   "handle": "LerrelPinto",
+   "entity": "lerrel-pinto",
+   "scope": "broad"
+  },
+  {
+   "handle": "ericjang11",
+   "entity": null,
+   "scope": "broad"
+  },
+  {
+   "handle": "a16z",
+   "entity": "a16z",
+   "scope": "broad"
+  },
+  {
+   "handle": "lux_capital",
+   "entity": "lux-capital",
+   "scope": "broad"
+  },
+  {
+   "handle": "khoslaventures",
+   "entity": "khosla-ventures",
+   "scope": "broad"
+  },
+  {
+   "handle": "sequoia",
+   "entity": "sequoia",
+   "scope": "broad"
+  },
+  {
+   "handle": "kleinerperkins",
+   "entity": "kleiner-perkins",
+   "scope": "broad"
+  },
+  {
+   "handle": "Accel",
+   "entity": "accel",
+   "scope": "broad"
+  },
+  {
+   "handle": "IanCutress",
+   "entity": null,
+   "scope": "domain"
+  },
+  {
+   "handle": "ServeTheHome",
+   "entity": null,
+   "scope": "domain"
+  }
+ ]
+}

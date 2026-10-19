@@ -21,7 +21,7 @@ export default async function Sources() {
       </header>
       <div className="kpis" style={{ gridTemplateColumns: "repeat(auto-fit, minmax(180px, 1fr))" }}>
         {ORDER.map((c) => { const s = ch.get(c); return (
-          <div className="kpi" key={c}><span className="k">{CHANNEL_LABEL[c]}</span><div className="v" style={{ fontSize: 26 }}>{s ? STATE[s.state] : "Live"}</div><div className="s">{s?.count != null ? `${s.count} signals · ` : ""}{s?.checkedAt ? istStamp(s.checkedAt) : ""}</div></div>
+          <div className="kpi" key={c}><span className="k">{CHANNEL_LABEL[c]}</span><div className="v" style={{ fontSize: 26 }}>{s ? (s.note === "Session expired" ? "Session expired" : STATE[s.state]) : "Live"}</div><div className="s">{s?.count != null ? `${s.count} signals · ` : ""}{s?.checkedAt ? istStamp(s.checkedAt) : ""}</div></div>
         ); })}
       </div>
       {ORDER.map((c) => { const list = SOURCES.filter((s) => s.channel === c); if (!list.length) return null; return (
