@@ -1,17 +1,17 @@
-PASS  archive refreshed recently (collector/cron/ingest)  — archive updated 19/10/2026, 2:38:22 pm IST
+PASS  archive refreshed recently (collector/cron/ingest)  — archive updated 19/10/2026, 4:29:29 pm IST
 PASS  api/signals returns items  — 200 items
-PASS  channel publisher: live with fresh items  — 282 in 21-day window · newest 0.1h old
-PASS  channel company: live with fresh items  — 42 in 21-day window · newest 65.6h old
-PASS  channel substack: live with fresh items  — 25 in 21-day window · newest 0.6h old
-PASS  channel vc: live with fresh items  — 13 in 21-day window · newest 11.8h old
-PASS  channel arxiv: live with fresh items  — 142 in 21-day window · newest 64.6h old
-PASS  channel github: live with fresh items  — 5 in 21-day window · newest 89.7h old
-PASS  channel hn: live with fresh items  — 26 in 21-day window · newest 18.3h old
-PASS  channel reddit: live with fresh items  — 132 in 21-day window · newest 0.1h old
-PASS  channel x: live with fresh items  — 64 in 21-day window · newest 4.0h old
-PASS  box-collector items visible on site  — 166 items from collector-fed sources
+PASS  channel publisher: live with fresh items  — 285 in 21-day window · newest 0.1h old
+PASS  channel company: live with fresh items  — 42 in 21-day window · newest 66.1h old
+PASS  channel substack: live with fresh items  — 25 in 21-day window · newest 1.1h old
+PASS  channel vc: live with fresh items  — 13 in 21-day window · newest 12.3h old
+PASS  channel arxiv: live with fresh items  — 142 in 21-day window · newest 65.2h old
+PASS  channel github: live with fresh items  — 5 in 21-day window · newest 90.2h old
+PASS  channel hn: live with fresh items  — 26 in 21-day window · newest 18.8h old
+PASS  channel reddit: live with fresh items  — 133 in 21-day window · newest 0.7h old
+PASS  channel x: live with fresh items  — 64 in 21-day window · newest 4.6h old
+PASS  box-collector items visible on site  — 167 items from collector-fed sources
 PASS  desktop /  — 200
-FAIL  desktop /signals  — 200 · errors: 404 /s/5sc65w4cvogc?_rsc=1Sy8KAzmH8xazrBj | Failed to load resource: the server responded with a status of 404 ()
+PASS  desktop /signals  — 200
 PASS  desktop /entities  — 200
 PASS  desktop /deals  — 200
 PASS  desktop /market  — 200
@@ -20,7 +20,7 @@ PASS  desktop /e/figure  — 200
 PASS  desktop /e/nvidia  — 200
 PASS  desktop /e/a16z  — 200
 PASS  desktop /e/jensen-huang  — 200
-PASS  desktop /s/7bixx35tm5q7  — 200
+PASS  desktop /s/trm83t9kqo2  — 200
 PASS  desktop 404 page
 PASS  mobile /  — 200
 PASS  mobile /signals  — 200
@@ -32,20 +32,20 @@ PASS  mobile /e/figure  — 200
 PASS  mobile /e/nvidia  — 200
 PASS  mobile /e/a16z  — 200
 PASS  mobile /e/jensen-huang  — 200
-PASS  mobile /s/7bixx35tm5q7  — 200
+PASS  mobile /s/trm83t9kqo2  — 200
 PASS  mobile 404 page
-PASS  feed filter: vertical  — 490 → 249
+PASS  feed filter: vertical  — 492 → 250
 PASS  feed filter: keyword  — nvidia → 60
-PASS  feed filter: channel chip  — publisher → 205
+PASS  feed filter: channel chip  — publisher → 206
 PASS  feed filter: category chip  — funding → 6
-PASS  feed filter: range 24h  — 24h → 83
+PASS  feed filter: range 24h  — 24h → 85
 PASS  feed: show more  — 50 → 110
 PASS  Cmd-K search navigates  — ENTITY → /e/figure
 PASS  header search button opens Cmd-K
 PASS  watchlist: star saves locally  — ["figure"]
 PASS  watchlist: feed filter  — 0 signals for watchlist
 PASS  watchlist: entity directory filter
-PASS  share link copies /s/ URL  — https://phyai-wire.vercel.app/s/7bixx35tm5q7
+PASS  share link copies /s/ URL  — https://phyai-wire.vercel.app/s/trm83t9kqo2
 PASS  shared link resolves
 PASS  deals: charts render  — 68 bars
 PASS  deals: deal log  — 50 rows
@@ -57,9 +57,10 @@ PASS  market: estimate spectrum  — 16 estimates
 PASS  interactions: no console errors
 PASS  ingest rejects missing token
 PASS  ingest rejects wrong token
-PASS  ingest accepts collector token (sweep + merge + store)  — archive 732 items
+PASS  ingest accepts collector token (sweep + merge + store)  — archive 735 items
 PASS  cron route rejects unauthenticated calls
-PASS  internal link crawl: all 200  — 94 pages crawled
-PASS  outbound citation links: none 404  — 371 links · 336 OK · 35 bot-blocked/paywalled (401/403/timeout) · 0 missing 
+PASS  internal link crawl: all 200  — 95 pages crawled
+PASS  outbound citation links: none 404  — 372 links · 337 OK · 35 bot-blocked/paywalled (401/403/timeout) · 0 missing 
 
-62/63 checks passed against https://phyai-wire.vercel.app at 19/10/2026, 4:18:15 pm IST
+63/63 checks passed against https://phyai-wire.vercel.app at 19/10/2026, 4:48:58 pm IST
+EXIT 0

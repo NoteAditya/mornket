@@ -42,3 +42,14 @@ Scheduled on the box with `collector/daemon.sh start` (every 30 min; `status` / 
 
 **X channel:** add `TWITTER_AUTH_TOKEN` and `TWITTER_CT0` (from the account owner) to the env file;
 the next run starts posting X signals automatically.
+
+## Security
+
+- **Write endpoints** (`/api/ingest`, `/api/cron/refresh`) require a bearer secret, checked in constant time (SHA-256 + `timingSafeEqual`). Missing or wrong token → 401.
+  - `/api/ingest`: POST only (others 405), JSON only, 1 MB body cap, per-field schema validation (http(s) URLs only, HTML stripped, length caps, channel/state whitelists), at most 600 items per call.
+  - `/api/cron/refresh`: GET only with `CRON_SECRET` (Vercel Cron), POST only with `REFRESH_TOKEN` (GitHub Actions backstop).
+  - Rate limits: a Vercel WAF rule (10 req/min per IP on `/api/ingest` and `/api/cron/*`, free Hobby rule) plus a best-effort in-function limiter.
+- **XSS**: React escapes all text; there is no `dangerouslySetInnerHTML`. Scraped HTML is stripped, only `http:`/`https:` links are stored or rendered, and external links use `rel="noopener noreferrer nofollow"`.
+- **Headers**: strict CSP (`default-src 'self'`, `frame-ancestors 'none'`, `object-src 'none'`), HSTS (2y, preload), `X-Frame-Options: DENY`, `nosniff`, Referrer-Policy, Permissions-Policy, COOP/CORP.
+- **Secrets** live only in Vercel env, the GitHub Actions secret, and `~/.config/mornket/collector.env` (mode 600, never committed). The collector opens no ports and redacts every secret value from its logs. Public APIs return display data only.
+- **Rotate** with `openssl rand -hex 32`, piped into `vercel env add`, `gh secret set`, and the collector env file. Never print the values.
