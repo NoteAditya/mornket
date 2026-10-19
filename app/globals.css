@@ -321,3 +321,5 @@ a.tag:hover { text-decoration: none; background: var(--rule); color: var(--ink);
 }
 .only-sm { display: none; }
 @media (max-width: 640px) { .only-sm { display: block; } .only-lg { display: none; } }
+.brand small, .kbtn .t, .live { white-space: nowrap; }
+@media (max-width: 1320px) { .brand small { display: none; } }

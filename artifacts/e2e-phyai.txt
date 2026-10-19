@@ -1,0 +1,17 @@
+PASS  archive refreshed recently (collector/cron/ingest)  — archive updated 19/10/2026, 2:38:22 pm IST
+PASS  api/signals returns items  — 200 items
+PASS  channel publisher: live with fresh items  — 282 in 21-day window · newest 0.1h old
+PASS  channel company: live with fresh items  — 42 in 21-day window · newest 65.6h old
+PASS  channel substack: live with fresh items  — 25 in 21-day window · newest 0.6h old
+PASS  channel vc: live with fresh items  — 13 in 21-day window · newest 11.8h old
+PASS  channel arxiv: live with fresh items  — 142 in 21-day window · newest 64.6h old
+PASS  channel github: live with fresh items  — 5 in 21-day window · newest 89.7h old
+PASS  channel hn: live with fresh items  — 26 in 21-day window · newest 18.3h old
+PASS  channel reddit: live with fresh items  — 132 in 21-day window · newest 0.1h old
+PASS  channel x: live with fresh items  — 64 in 21-day window · newest 4.0h old
+PASS  box-collector items visible on site  — 166 items from collector-fed sources
+PASS  desktop /  — 200
+FAIL  desktop /signals  — 200 · errors: 404 /s/5sc65w4cvogc?_rsc=1Sy8KAzmH8xazrBj | Failed to load resource: the server responded with a status of 404 ()
+PASS  desktop /entities  — 200
+PASS  desktop /deals  — 200
+PASS  desktop /market  — 200
