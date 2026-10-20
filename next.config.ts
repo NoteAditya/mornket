@@ -8,8 +8,8 @@ const config: NextConfig = {
   },
   async headers() {
     const csp = [
-      "default-src 'self'", "script-src 'self' 'unsafe-inline'", "style-src 'self' 'unsafe-inline'", "img-src 'self' data: https:",
-      "font-src 'self'", "connect-src 'self'", "frame-src 'none'", "frame-ancestors 'none'", "object-src 'none'", "base-uri 'self'",
+      "default-src 'self'", "script-src 'self' 'unsafe-inline' https://va.vercel-scripts.com", "style-src 'self' 'unsafe-inline'", "img-src 'self' data: https:",
+      "font-src 'self'", "connect-src 'self' https://va.vercel-scripts.com", "frame-src 'none'", "frame-ancestors 'none'", "object-src 'none'", "base-uri 'self'",
       "form-action 'self'", "manifest-src 'self'", "worker-src 'self'", "upgrade-insecure-requests",
     ].join("; ");
     const common = [
