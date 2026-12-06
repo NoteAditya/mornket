@@ -1,0 +1,4 @@
+:HL["/mornket/_next/static/chunks/1b-v0f5hmp5x7.css","style"]
+2:[["children",{"s":"__PAGE__","h":160}]]
+1:[["children",{"s":"/_not-found","h":96,"c":"$Q2"}]]
+0:{"b":"P7-kB9jYk87W7riHd0AWP","t":{"t":{"s":"","h":80,"c":"$Q1"}}}

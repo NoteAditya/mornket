@@ -1,0 +1,40 @@
+1:"$Sreact.fragment"
+2:"/mornket/_next/static/chunks/0lyxmz343481u.js"
+3:"/mornket/_next/static/chunks/43q5glgybupr7.js"
+4:I[70119,["$2","$3"],"Header"]
+5:"/mornket/_next/static/chunks/3fyh42pkiby5d.js"
+6:I[39756,["$5"],"default"]
+7:I[37457,["$5"],"default"]
+8:I[22016,["$2","$3"],""]
+9:I[83170,["$2","$3"],"CommandK"]
+10:I[97367,["$5"],"OutletBoundary"]
+11:"$Sreact.suspense"
+14:"ViewportBoundary"
+15:I[97367,["$5"],"$14"]
+16:"MetadataBoundary"
+17:I[97367,["$5"],"$16"]
+:HL["/mornket/_next/static/chunks/1b-v0f5hmp5x7.css","style"]
+b:X
+e:X
+e:C
+f:[["children",{"s":"__PAGE__","h":160,"d":{"r":["$","$1","c",{"children":[["$","div",null,{"className":"wrap","children":["$","div",null,{"className":"det","children":[["$","p",null,{"className":"k","children":"404"}],["$","h1",null,{"children":"No signal on this frequency."}],["$","p",null,{"style":{"marginTop":24},"children":["$","$L8",null,{"className":"btn pri","href":"/","children":"Back to the brief"}]}]]}]}],null,["$","$L10",null,{"children":["$","$11",null,{"name":"Next.MetadataOutlet","children":"$@12"}]}]]}],"p":"$@13","v":null,"s":"$b"}}]]
+c:[["children",{"s":"/_not-found","h":96,"d":{"r":["$","$1","c",{"children":[null,["$","$L6",null,{"parallelRouterKey":"children","template":["$","$L7",null,{}]}]]}],"p":"$@d","v":"$e","s":"$b"},"c":"$Qf"}]]
+0:{"t":{"t":{"s":"","h":80,"d":{"r":["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/mornket/_next/static/chunks/1b-v0f5hmp5x7.css","precedence":"next"}],["$","script","script-0",{"src":"/mornket/_next/static/chunks/0lyxmz343481u.js","async":true}],["$","script","script-1",{"src":"/mornket/_next/static/chunks/43q5glgybupr7.js","async":true}]],["$","html",null,{"lang":"en","className":"GhxxXG_variable x32OmW_variable BrTejq_variable","children":["$","body",null,{"children":[["$","a",null,{"className":"skip","href":"#main","children":"Skip to content"}],["$","$L4",null,{"updatedAt":"2026-12-06T01:42:59.258Z"}],["$","main",null,{"id":"main","children":["$","$L6",null,{"parallelRouterKey":"children","template":["$","$L7",null,{}],"notFound":[["$","div",null,{"className":"wrap","children":["$","div",null,{"className":"det","children":[["$","p",null,{"className":"k","children":"404"}],["$","h1",null,{"children":"No signal on this frequency."}],["$","p",null,{"style":{"marginTop":24},"children":["$","$L8",null,{"className":"btn pri","href":"/","children":"Back to the brief"}]}]]}]}],[]]}]}],["$","footer",null,{"className":"ft","children":["$","div",null,{"className":"wrap ft-in","children":[["$","div",null,{"children":[["$","p",null,{"className":"big","children":"Signals, not noise. Sources, not rumours."}],["$","p",null,{"className":"muted","style":{"margin":0,"maxWidth":"52ch"},"children":"Every headline links to its original publisher. Every number on a profile, deal or market page carries its source and date. Modelled figures are labelled as estimates."}]]}],["$","div",null,{"children":[["$","h4",null,{"children":"Read"}],["$","ul",null,{"children":[["$","li",null,{"children":["$","$L8",null,{"href":"/","children":"Today's brief"}]}],["$","li",null,{"children":["$","$L8",null,{"href":"/signals","children":"All signals"}]}],["$","li",null,{"children":["$","$L8",null,{"href":"/deals","children":"Deals tracker"}]}],["$","li",null,{"children":["$","$L8",null,{"href":"/market","children":"Market sizing"}]}]]}]]}],["$","div",null,{"children":[["$","h4",null,{"children":"Reference"}],["$","ul",null,{"children":[["$","li",null,{"children":["$","$L8",null,{"href":"/entities","children":"Entities"}]}],["$","li",null,{"children":["$","$L8",null,{"href":"/sources","children":"Sources & channels"}]}],["$","li",null,{"children":["$","$L8",null,{"href":"/market#method","children":"Methodology"}]}],["$","li",null,{"children":["$","span",null,{"className":"muted","children":"Times shown in IST"}]}]]}]]}]]}]}],["$","$L9",null,{}]]}]}]]}],"p":"$@a","v":null,"s":"$b"},"c":"$Qc"},"h":{"r":["$","$1","h",{"children":[["$","meta",null,{"name":"robots","content":"noindex"}],["$","$L15",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}],["$","meta","2",{"name":"theme-color","content":"#f3f0e8"}]]}],["$","$L17",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$11",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"PhyAI Wire — Signals for Physical AI, Robotics & Hardware"}],["$","meta","1",{"name":"description","content":"A live signal desk for Physical AI, robotics and the hardware beneath them: ranked news from original publishers, a sourced funding tracker, entity profiles and cited market sizing."}],["$","meta","2",{"name":"application-name","content":"PhyAI Wire"}],["$","link","3",{"rel":"canonical","href":"https://noteaditya.github.io/mornket/_not-found/"}],["$","meta","4",{"property":"og:title","content":"PhyAI Wire — Signals for Physical AI, Robotics & Hardware"}],["$","meta","5",{"property":"og:description","content":"Ranked signals from original publishers, sourced deals, entity profiles and cited TAM/SAM/SOM."}],["$","meta","6",{"property":"og:url","content":"https://noteaditya.github.io/mornket/"}],["$","meta","7",{"property":"og:site_name","content":"PhyAI Wire"}],["$","meta","8",{"property":"og:image","content":"https://noteaditya.github.io/mornket/opengraph-image?67c55736b3590065"}],["$","meta","9",{"property":"og:image:type","content":"image/png"}],["$","meta","10",{"property":"og:image:width","content":"1200"}],["$","meta","11",{"property":"og:image:height","content":"630"}],["$","meta","12",{"property":"og:image:alt","content":"PhyAI Wire — Signals for Physical AI, Robotics & Hardware"}],["$","meta","13",{"property":"og:type","content":"website"}],["$","meta","14",{"name":"twitter:card","content":"summary_large_image"}],["$","meta","15",{"name":"twitter:title","content":"PhyAI Wire — Signals for Physical AI, Robotics & Hardware"}],["$","meta","16",{"name":"twitter:description","content":"Ranked signals from original publishers, sourced deals, entity profiles and cited TAM/SAM/SOM."}],"$L18","$L19","$L1a","$L1b","$L1c","$L1d","$L1e"]}]}],null]}],"$L1f"]}],"p":"$@20","v":null,"s":"$b"}},"a":"$@21","u":"$@22","b":"P7-kB9jYk87W7riHd0AWP"}
+23:I[27201,["$5"],"IconMark"]
+12:null
+18:["$","meta","17",{"name":"twitter:image","content":"https://noteaditya.github.io/mornket/twitter-image?2298766095c86a39"}]
+19:["$","meta","18",{"name":"twitter:image:alt","content":"PhyAI Wire — Signals for Physical AI, Robotics & Hardware"}]
+1a:["$","meta","19",{"name":"twitter:image:type","content":"image/png"}]
+1b:["$","meta","20",{"name":"twitter:image:width","content":"1200"}]
+1c:["$","meta","21",{"name":"twitter:image:height","content":"630"}]
+1d:["$","link","22",{"rel":"icon","href":"/mornket/icon.svg"}]
+1e:["$","$L23","23",{}]
+1f:["$","meta",null,{"name":"next-size-adjust","content":""}]
+b:300
+22:true
+b:C
+21:0
+d:"$undefined"
+a:"$undefined"
+20:"$undefined"
+13:"$undefined"
