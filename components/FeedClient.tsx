@@ -36,7 +36,8 @@ export function FeedClient({ initial, channels, entity }: { initial: Signal[]; c
     if (range !== "7d") p.set("range", range); if (q) p.set("q", q); if (watchOnly) p.set("watch", "1"); if (sort !== "latest") p.set("sort", sort); if (chatter) p.set("chatter", "1"); if (ent) p.set("e", ent);
     const s = p.toString(); history.replaceState(null, "", s ? `?${s}` : location.pathname);
   }, [v, ch, cat, range, q, watchOnly, sort, ent, entity, chatter]);
-  useEffect(() => { // near-real-time polling
+  useEffect(() => { // near-real-time polling on server hosts (disabled in static GitHub Pages snapshot)
+    if (process.env.NEXT_PUBLIC_GITHUB_PAGES === "true") return;
     const tick = async () => {
       setNow(Date.now());
       if (document.visibilityState !== "visible") return;

@@ -18,7 +18,11 @@ import { istStamp, CAT_LABEL, VERT_LABEL } from "@/lib/format";
 
 export const revalidate = 600;
 export const dynamicParams = true;
-export async function generateStaticParams() { return []; }
+export async function generateStaticParams() {
+  if (process.env.GITHUB_PAGES !== "true") return [];
+  const feed = await getFeed();
+  return feed.items.slice(0, 200).map((s) => ({ id: s.id }));
+}
 
 export async function generateMetadata({ params }: { params: Promise<{ id: string }> }): Promise<Metadata> {
   const { id } = await params; const s = await findSignal(id, (await getFeed()).items);

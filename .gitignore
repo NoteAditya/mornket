@@ -2,6 +2,7 @@
 .vercel
 node_modules
 .next
+out
 scratch
 artifacts/*.png
 !artifacts/.keep

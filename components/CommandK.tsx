@@ -24,7 +24,10 @@ export function CommandK() {
   }, []);
   useEffect(() => {
     if (!open) return; setTimeout(() => inp.current?.focus(), 10); document.body.style.overflow = "hidden";
-    if (!docs) fetch("/api/search").then((x) => x.json()).then((j: Doc[]) => setDocs(j)).catch(() => setDocs([]));
+    const searchUrl = process.env.NEXT_PUBLIC_GITHUB_PAGES === "true"
+      ? `${process.env.NEXT_PUBLIC_BASE_PATH ?? ""}/search-index.json`
+      : "/api/search";
+    if (!docs) fetch(searchUrl).then((x) => x.json()).then((j: Doc[]) => setDocs(j)).catch(() => setDocs([]));
     return () => { document.body.style.overflow = ""; };
   }, [open, docs]);
   const res = useMemo(() => {

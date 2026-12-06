@@ -1,4 +1,6 @@
 import { cache } from "react";
+import { existsSync, readFileSync } from "node:fs";
+import { join } from "node:path";
 import { sweep, mergeArchive } from "./pipeline";
 import { readArchive } from "./store";
 import type { Signal, ChannelStatus } from "./types";
@@ -8,6 +10,12 @@ import type { Channel } from "@/data/sources";
 export interface Feed { items: Signal[]; generatedAt: string; liveSources: number; failedSources: number; channels: ChannelStatus[]; archivedAt?: string }
 
 export const getFeed = cache(async (): Promise<Feed> => {
+  if (process.env.GITHUB_PAGES === "true" && process.env.MORNKET_USE_BUILD_CACHE === "1") {
+    const cachePath = join(process.cwd(), "scripts", ".pages_feed_cache.json");
+    if (existsSync(cachePath)) {
+      return JSON.parse(readFileSync(cachePath, "utf8")) as Feed;
+    }
+  }
   const [live, archive] = await Promise.all([sweep(), readArchive()]);
   const items = archive?.items?.length ? mergeArchive(archive.items, live.items) : live.items;
   const arch = new Map((archive?.channels ?? []).map((c) => [c.channel, c]));
